@@ -14,7 +14,7 @@
     "react-dom": "^19.2.6"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^7.2# ONEX Landing Page\n\nA responsive landing page for ONEX, a package-forwarding service that lets people in Armenia\nshop from online stores abroad that don't ship there directly.\n\n**[▶ Live demo](https://onex-landing.vercel.app)**\n\n![screenshot](./screenshot.png)\n\n## What it does\n\nA multi-section marketing page built from 19 typed React components — header, hero, service\nsections, blog cards and footer. The blog section has a live search box that filters posts as\nyou type, with no page reload and no submit button.\n\nBuilt as a practice exercise: recreating an existing site from scratch in React + TypeScript to\npractise component architecture and typed props.\n*Not affiliated with ONEX.*\n\n## Built with\n\nReact 19 · TypeScript · Vite · Vercel\n\n## Known limits\n\n- The search matches post **titles** only — not the text inside a post.\n- Content is hardcoded in a local data file. A production version would fetch it from an API or CMS.\n- Buttons and card links are presentational; navigation isn't wired up yet.\n\n## Run it locally\n\n```bash\nnpm install\nnpm run dev\n```9.0",
     "@eslint/js": "^10.0.1",
     "@rolldown/plugin-babel": "^0.2.3",
     "@types/babel__core": "^7.20.5",
