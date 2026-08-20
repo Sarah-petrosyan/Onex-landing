@@ -1,10 +1,17 @@
+import { useState } from "react";
 import SectionHeader from "./Section_header.tsx";
 import {Blog_info} from "../server.ts";
 import Card from "./card.tsx";
 
 function Blog() {
+    const [query, setQuery] = useState("");
+    console.log("Blog rendered, query is:", query);
+    const visible = Blog_info.values.filter(res =>
+        res.title.toLowerCase().includes(query.toLowerCase())
+    );
     return (
         <section className="section-padding">
+            <input value={query} onChange={e => setQuery(e.target.value)} placeholder="Search posts" />
             <div className="container py-3 text-center">
 
                 <SectionHeader
@@ -15,7 +22,7 @@ function Blog() {
                 </SectionHeader>
                 <div className="row my-3 radius-3">
                     {
-                        Blog_info.values.map(res=>(
+                       visible.map(res=>(
                             <Card
                                 key={res.id}
                                 title={res.title}
