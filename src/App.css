@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-primary {
+    color: #5DBA2F;
+}
+
+.top-header {
+    background-color: black;
+    color: white;
+    padding: 15px 0;
+}
+
+.top-header p {
+    font-size: 14px;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px 0;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.j-between {
+    justify-content: space-between;
+}
+
+.bg-primary {
+    background-color: #5DBA2F;
+    color: white;
+}
+
+.bg-secondary {
+    background-color: #f9f9f8;
+}
+
+.bg-third {
+    background-color: #f1c40f;
+    color: white;
+}
+
+.btn-sign {
+    height: 30px;
+    padding: 0 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+.default-menu {
+    display: flex;
+}
+
+.default-menu li {
+    list-style: none;
+    padding: 20px 5px;
+}
+
+.default-menu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 12px;
+}
+
+.mega-menu {
+    padding: 10px 0;
+    background-color: white;
+}
+
+.main-logo {
+    width: 130px;
+    margin: 10px;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu li {
+    list-style: none;
+    padding: 10px;
+}
+
+.menu li a {
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container-fluid {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.vh-50 {
+    height: 50vh;
+}
+
+.section-padding {
+    padding: 30px 0;
+    margin-bottom: 20px;
+}
+
+.bg-image-1 {
+    background-image: url('/images/hero-bg.jpg');
+    background-size: cover;
+}
+
+.py-3 {
+    padding: 30px 0;
+}
+
+.my-3 {
+    margin: 30px 0;
+}
+
+.radius-2 {
+    border-radius: 20px;
+}
+
+.radius-right {
+    border-radius: 0 10px 10px 0;
+}
+
+.title {
+    font-size: 35px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.text {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.star-group {
+    white-space: nowrap;
+    margin: 20px 0;
+}
+
+.star-group i {
+    color: #5DBA2F;
+    font-size: 10px;
+}
+
+.star-group .star-large {
+    font-size: 20px;
+}
+
+.input-field {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+}
+
+.input-control {
+    width: 90%;
+    height: 55px;
+    padding: 10px;
+    outline: 2px solid rgba(86, 86, 86, 0.64);
+    border-radius: 10px 0 0 10px;
+    border: none;
+}
+
+.btn-primary {
+    font-size: 14px;
+    padding: 10px 80px;
+    border: none;
+    margin-bottom: 50px;
+}
+
+.outline-secondary {
+    outline: 1px solid rgba(0, 0, 0, 0.32);
+}
+
+.p-2 {
+    padding: 20px;
+}
+
+.text-field {
+    width: 45%;
+    margin: 0 auto;
+}
+
+.img-fluid {
+    width: 40%;
+}
+
+.radius-4x {
+    border-radius: 10px;
+}
+
+.py-2 {
+    padding: 20px 0;
+}
+
+.outline-primary {
+    outline: 1px solid #5DBA2F;
+}
+
+.radius-3 {
+    border-radius: 20px 0 10px 0;
+}
+
+.btn-secondary {
+    font-size: 20px;
+    padding: 30px;
+    border: 1px solid #5DBA2F;
+    color: #5DBA2F;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.card {
+    width: 30%;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-2 {
+    width: 30%;
+    padding-bottom: 20px;
+}
+
+.card-2 img {
+    width: 100%;
+}
+
+.card-3 {
+    width: 30%;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.21);
+    margin-right: 3px;
+}
+
+.card-3 img {
+    width: 100%;
+}
+
+.smart-service p {
+    text-align: left;
+    margin: 10px 0;
+}
+
+.smart-skill {
+    display: flex;
+    gap: 0 10px;
+}
+
+.smart-skill img {
+    width: 30px;
+    object-fit: contain;
+}
+
+.shops {
+    display: flex;
+    gap: 20px 0;
+    padding: 10px;
+    margin: auto;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.shop-image {
+    width: calc(100% / 6);
+    text-align: center;
+    padding: 20px 0;
+    border-left: 1px solid rgba(51, 39, 39, 0.21);
+    border-right: 1px solid rgba(51, 39, 39, 0.21);
+}
+
+.shop-image img {
+    width: 50%;
+}
+
+.social-icons-group {
+    display: flex;
+}
+
+.social-icons-group img {
+    width: 30px;
+    margin-right: 10px;
+}
