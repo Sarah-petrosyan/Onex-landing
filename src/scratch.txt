@@ -1,3 +1,14 @@
 import Contact from "./components/Contact.tsx"
 
 <Contact/>
+
+// 1. the memory
+const [ query , setQuery ] = useState("");
+
+// 2. the input
+<input value={ query} onChange={e =>setQuery(e.target.value)} />
+
+// 3. the derived list
+const visible = Blog_info.values.filter(res =>
+  res.title.toLowerCase().includes( query .toLowerCase())
+);
