@@ -5,7 +5,7 @@ shop from online stores abroad that don't ship there directly.
 
 **[▶ Live demo](https://onex-landing.vercel.app)**
 
-![screenshot](./screenshot.png)
+![screenshot](./public/preview.png)
 
 ## What it does
 
